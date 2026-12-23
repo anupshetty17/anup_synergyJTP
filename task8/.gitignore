@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw datasets and archives
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# Keep the data directory in Git
+!data/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
